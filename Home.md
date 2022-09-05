@@ -7,8 +7,8 @@ The root will be "/api/v2/".
 ## Endpoints
 
  - /health
- - [/module](https://github.com/parabible/parabible-server-2/wiki/module)
+ - [/module](https://github.com/parabible/parabible-server-2/wiki/API/Module)
  - /word
- - [/text](https://github.com/parabible/parabible-server-2/wiki/text)
+ - [/text](https://github.com/parabible/parabible-server-2/wiki/API/Text)
  - /termSearch
  - /highlight
