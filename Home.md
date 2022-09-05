@@ -1,0 +1,14 @@
+Welcome to the Parabible Server wiki!
+
+The API in version 2 of Parabible handles the following endpoints:
+
+The root will be "/api/v2/".
+
+## Endpoints
+
+ - /health
+ - /module
+ - /word
+ - /text
+ - /termSearch
+ - /highlight
