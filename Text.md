@@ -1,4 +1,4 @@
-## Endpoint: /api/v2/text
+Endpoint: /api/v2/text
 
 ## Parameters
 
