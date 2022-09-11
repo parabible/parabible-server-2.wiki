@@ -2,7 +2,7 @@ Endpoint: /api/v2/word
 
 ## Parameters
 
-| Parameter | Description | Explanation |
+| Parameter | Description |
 |---|---|---|
 | wid | Word ID to lookup within module |
 | moduleId | Module ID within which to find word |
