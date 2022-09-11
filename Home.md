@@ -8,7 +8,7 @@ The root will be "/api/v2/".
 
  - /health
  - [/module](https://github.com/parabible/parabible-server-2/wiki/Module)
- - /word
+ - [/word](https://github.com/parabible/parabible-server-2/wiki/Word)
  - [/text](https://github.com/parabible/parabible-server-2/wiki/Text)
  - /termSearch
  - /highlight
