@@ -52,6 +52,7 @@ t.1.data.stem=piel
 | Parameter | Description |
 |---|---|
 | modules | A case insensitive, comma separated list of module abbreviations. Any module that has text in a parallel ID that contains a match will be included in results. The `SearchTerms` endpoint will search all modules for `SearchTerms` irrespective of whether they are included in this parameter. |
+| treeNodeType | The type of syntax range within which search terms must appear. Accepts `phrase`, `clause`, `sentence`, and `verse`, all of which require that the search terms all appear in the same module. Additionally, `parallel` may be specified, which allows search terms to appear in any module, provided that they are appear in aligned verses. |
 | reference | \[Optional\] Comma separated list of reference strings. The `SearchTerms` endpoint will filter results to those ocurring within specified reference(s). |
 | pageSize | \[Optional\] Size of page (i.e., number of results) to return. Default: **10**. Maximum: (TODO: define max). |
 | pageNumber | \[Optional\] Page number to return. Default: **0**. (TODO: specify what happens when pagenumber is out of bounds). |
