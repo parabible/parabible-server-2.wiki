@@ -21,7 +21,7 @@ type SearchTerm = {
 
 Here is an example of the conversion from search terms to a `GET` parameters. Consider the following array of search terms:
 
-```
+```ts
 const searchTerms: SearchTerm[] = [{
     inverted: true,
     data: { 
