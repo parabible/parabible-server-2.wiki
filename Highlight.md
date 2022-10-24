@@ -3,7 +3,7 @@ Endpoint: /api/v2/highlight
 ## Parameters
 
 | Parameter | Description | Explanation |
-|---|---|
+|---|---|---|
 | t | Search Terms | (see the definition in [TermSearch](./TermSearch)) |
 | modules | A case insensitive, comma separated list of module abbreviations. | "Modules" are Bible versions, including original languages and modern translations. A list of valid module abbreviations may be found at the [module](https://github.com/parabible/parabible-server-2/wiki/module) endpoint. |
 | corpusFilter | A book + chapter/verse reference. | Books currently only include the Protestant canon but Parabible aspires to handle additional literature (e.g., the Apostolic Fathers [**now included!**]). |
