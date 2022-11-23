@@ -1,4 +1,14 @@
-Returns a list of modules in the form:
+Endpoint: /api/v2/module
+
+*[Documentation incomplete]*
+
+No parameters.
+
+Example: [/api/v2/module](https://dev.parabible.com/api/v2/module)
+
+## Returns
+
+The `data` property contains an array like:
 
 ```
 {
