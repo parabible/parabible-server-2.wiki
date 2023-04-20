@@ -6,9 +6,11 @@ The root will be "/api/v2/".
 
 ## Endpoints
 
- - [/health](https://github.com/parabible/parabible-server-2/wiki/Health)
- - [/module](https://github.com/parabible/parabible-server-2/wiki/Module)
- - [/word](https://github.com/parabible/parabible-server-2/wiki/Word)
- - [/text](https://github.com/parabible/parabible-server-2/wiki/Text)
- - [/termSearch](https://github.com/parabible/parabible-server-2/wiki/TermSearch)
- - [/highlight](https://github.com/parabible/parabible-server-2/wiki/Highlight)
+| Endpoint | Description |
+---
+| [/health](https://github.com/parabible/parabible-server-2/wiki/Health) | Get status/health (i.e., alive) |
+| [/module](https://github.com/parabible/parabible-server-2/wiki/Module) | Get available module (translation) information |
+| [/word](https://github.com/parabible/parabible-server-2/wiki/Word) | Get morphological data for a given word |
+| [/text](https://github.com/parabible/parabible-server-2/wiki/Text) | Get text for verses/chapters |
+| [/termSearch](https://github.com/parabible/parabible-server-2/wiki/TermSearch) | Get search results based on search term filters |
+| [/highlight](https://github.com/parabible/parabible-server-2/wiki/Highlight) | Get highlights based on search terms for given texts |
