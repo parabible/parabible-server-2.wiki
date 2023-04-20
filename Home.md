@@ -7,7 +7,7 @@ The root will be "/api/v2/".
 ## Endpoints
 
 | Endpoint | Description |
----
+|---|---|
 | [/health](https://github.com/parabible/parabible-server-2/wiki/Health) | Get status/health (i.e., alive) |
 | [/module](https://github.com/parabible/parabible-server-2/wiki/Module) | Get available module (translation) information |
 | [/word](https://github.com/parabible/parabible-server-2/wiki/Word) | Get morphological data for a given word |
