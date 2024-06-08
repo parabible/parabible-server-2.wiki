@@ -79,11 +79,21 @@ type WarmWordSet = {
     wids: number[]
 }
 
+type TextResult = {
+	parallelId: number
+	moduleId: number
+	rid: number
+	type: "wordArray" | "html"
+	wordArray: WordArray
+	html: string
+}
+
 type TermSearchEndpointResult = {
     count: number
-    orderedResults: ParallelIdMatch[]
-    matchingText: MatchingText[]
+    matchingText: TextResult[][][]
     matchingWords: MatchingWord[]
     warmWords: WarmWordSet[]
 }
 ```
+
+To display results, map over the `matchingText` array. The first dimension represents rows of results; the second represents each `module` in the request (in the order requested); the third dimension reperesents the `TextResult` objects (it is an array because, for some `verseNodeType`s [ahem "sentence"], the result may span more than one verse).
